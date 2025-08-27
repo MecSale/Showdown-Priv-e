@@ -97,3 +97,4 @@ Staff
 Contributors
 
 - See http://pokemonshowdown.com/credits
+# Showdown-Priv-e
